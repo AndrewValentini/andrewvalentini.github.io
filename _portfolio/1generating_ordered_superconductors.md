@@ -1,6 +1,6 @@
 ---
-title: "Diffusion-Based Discovery of Ordered Superconductors"
-excerpt: "Abstract: To address the disconnect between novel computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 superconductors labeled with crystallographic disorder probability and superconducting critical temperature, and employ classifier-free guidance to steer sampling towards ordered and high-temperature superconductors. We demonstrate that this model exhibits a 2.05x improvement in the ability to generate ordered structures with respect to an unguided baseline, from 31.80% to 65.13%, in addition to a 4.16x improvement in the median superconducting critical temperature of generated materials, from a median Tc of 0.99K to 4.13K. Structures generated from this fine-tuned model are then screened through a multi-stage pipeline which employs machine learning and density functional theory calculations to assess disorder probability, thermodynamic stability, and superconducting properties, with selected structures advancing to experimental synthesis."
+title: "Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion"
+excerpt: "Abstract: To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature (T<sub>c</sub>) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-T<sub>c</sub> superconductors. Relative to an unguided baseline, our joint guidance triples the fraction of unique generated structures predicted to be ordered and nearly triples their median predicted T<sub>c</sub>. Structures generated from this model are then passed through a multi-stage screening pipeline that uses machine-learning models to assess disorder probability, novelty, thermodynamic and dynamical stability, and T<sub>c</sub>. By comparing sets of guided, unguided and elementally substituted structures passed through the same pipeline, we find that joint guidance more than doubles the fraction of stable candidates predicted to superconduct above 5 K relative to unguided generation and nearly triples it relative to elemental substitution. Guidance, however, lowers the fraction of candidates that are thermodynamically stable. Substitution, in contrast, generates far more novel candidates and therefore yields at least as many stable, high-T<sub>c</sub> candidates."
 collection: portfolio
 author_profile: true
 share: true
@@ -9,6 +9,8 @@ preview_image: /files/1D_kde_double_guidance_slide2.png
 preview_alt: "Density plots of critical temperature and disorder probability for the training data, Tc-guided samples, and Tc and disorder-guided samples"
 preview_caption: "Distributions of superconducting critical temperature (left) and disorder probability (right) for the training data and for structures generated with T<sub>c</sub> guidance alone and with joint T<sub>c</sub> &amp; disorder guidance."
 ---
+
+The paper, *Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion*, is available on arXiv <a href='https://arxiv.org/html/2611.36615v1'>here</a>.
 
 My poster is linked <a href='/files/posters/Diffusion_Based_Discovery_of_Ordered_Superconductors_Poster.pdf'>here</a>
 

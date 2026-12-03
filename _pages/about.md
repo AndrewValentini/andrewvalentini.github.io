@@ -20,6 +20,7 @@ You can also find me on my [UF page](https://sites.google.com/view/andrew-valent
 
 ## News
 
+- **Nov 2026:** Posted [*Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion*](https://arxiv.org/html/2611.36615v1) to arXiv
 - **Jul 2026:** Presented a poster on diffusion-based superconductor discovery at Purdue
 - **Summer 2026:** Completed the Erdős Institute Quantitative Finance program
 - **Oct 2025:** Earned the NVIDIA Getting Started with Deep Learning certification
